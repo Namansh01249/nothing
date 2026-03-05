@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Confirm Details</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h2>Confirm Details</h2>
+
+<label>Confirm Email</label>
+<input type="email" id="cemail">
+
+<label>Confirm Password</label>
+<input type="password" id="cpassword">
+
+<button onclick="checkData()">Submit</button>
+
+<p id="msg"></p>
+
+</div>
+
+<div id="romantic-animation"></div>
+
+<script src="animation.js"></script>
+
+<script>
+
+function checkData(){
+
+let email=localStorage.getItem("email");
+let password=localStorage.getItem("password");
+
+let cemail=document.getElementById("cemail").value;
+let cpassword=document.getElementById("cpassword").value;
+
+if(email===cemail && password===cpassword){
+
+document.getElementById("msg").innerHTML="Login Successful ❤️";
+
+startRomanticAnimation();
+
+}
+
+else{
+
+alert("Email or password does not match");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
